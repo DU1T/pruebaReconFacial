@@ -1,4 +1,4 @@
-package reconFacial;
+/*package reconFacial;
 
 import org.opencv.core.Mat;
 import org.opencv.core.Point;
@@ -35,4 +35,4 @@ while (camera.read(frame)) {
 
     if (HighGui.waitKey(1) == 27) break;
 }
-}
+}*/
