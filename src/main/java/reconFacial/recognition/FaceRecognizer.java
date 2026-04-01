@@ -15,7 +15,7 @@ public class FaceRecognizer
 
     // Umbral recomendado para FaceNet (similitud coseno)
     // Valores > 0.55 se consideran la misma persona
-    private static final float THRESHOLD = 0.55f;
+    private static final float THRESHOLD = 0.65f;
 
     /**
      * Constructor que recibe la base de datos externa compartida.
